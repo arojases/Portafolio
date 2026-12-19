@@ -26,12 +26,318 @@ const ashveilGallery = [
   ['End_game.jpg', 'Story ending', 'Final de la historia'],
 ];
 
+const skillShareSource = `${github}/The_Debuggers`;
+const skillShareScreenshots = [
+  image(
+    'skillshare',
+    'My_Dashboard.jpg',
+    text(
+      'Personal dashboard showing published skills and incoming test requests',
+      'Panel personalizado con habilidades publicadas y solicitudes de prueba recibidas',
+    ),
+  ),
+  image(
+    'skillshare',
+    'Browse_Skills.jpg',
+    text(
+      'Skills catalog with search, category filter and sorting',
+      'Catálogo con búsqueda, filtro por categoría y ordenación',
+    ),
+  ),
+  image(
+    'skillshare',
+    'My_Profile.jpg',
+    text(
+      'Account profile form with a test profile',
+      'Formulario de cuenta con un perfil de prueba',
+    ),
+  ),
+  image(
+    'skillshare',
+    'Login.jpg',
+    text('SkillShare sign-in form', 'Formulario de inicio de sesión'),
+  ),
+  image(
+    'skillshare',
+    'Register.jpg',
+    text('New account registration form', 'Formulario de registro de una cuenta'),
+  ),
+  image(
+    'skillshare',
+    'Skill_Detail.jpg',
+    text('Details of an example skill listing', 'Detalle de una habilidad de ejemplo'),
+  ),
+  image(
+    'skillshare',
+    'Learning_requests.jpg',
+    text(
+      'Incoming learning requests with test data',
+      'Solicitudes de aprendizaje recibidas con datos de prueba',
+    ),
+  ),
+  image(
+    'skillshare',
+    'Home.jpg',
+    text('Public SkillShare home page', 'Página de inicio pública de SkillShare'),
+  ),
+];
+
 export const projects: Project[] = [
+  {
+    id: 'skillshare',
+    slug: 'skillshare',
+    order: 1,
+    visible: true,
+    title: 'SkillShare',
+    category: text('Collaborative Full Stack Development', 'Desarrollo Full Stack Colaborativo'),
+    status: text('Completed', 'Finalizado'),
+    description: text(
+      'A collaborative learning platform that connects people who want to learn new skills with those willing to share their knowledge.',
+      'Plataforma colaborativa de aprendizaje que conecta personas interesadas en adquirir nuevas habilidades con otras dispuestas a compartir sus conocimientos.',
+    ),
+    overview: text(
+      'SkillShare is a completed academic web project built by three students from The_Debuggers for CSE 325 – .NET Software Development at Brigham Young University–Idaho in Fall 2026.',
+      'SkillShare es un proyecto web académico finalizado, desarrollado por tres estudiantes de The_Debuggers para CSE 325 – .NET Software Development de Brigham Young University–Idaho durante Fall 2026.',
+    ),
+    caseStudyLabels: {
+      problem: text('Project Goals', 'Objetivos del proyecto'),
+      solution: text('Solution', 'Solución'),
+      contributions: text('My Contributions', 'Mis contribuciones'),
+    },
+    problem: text(
+      'Help people find skills they want to learn and connect with community members willing to teach them.',
+      'Ayudar a las personas a encontrar habilidades que desean aprender y contactar a quienes están dispuestos a enseñarlas.',
+    ),
+    contributions: text(
+      'Ariel Rojas contributed the following work as a member of The_Debuggers.',
+      'Estos son los aportes de Ariel Rojas como integrante de The_Debuggers.',
+    ),
+    contributionItems: [
+      text(
+        'Implemented registration, sign-in and sign-out with ASP.NET Core Identity, backed by Entity Framework Core and Supabase PostgreSQL.',
+        'Implementé el registro, el inicio y el cierre de sesión con ASP.NET Core Identity, Entity Framework Core y PostgreSQL en Supabase.',
+      ),
+      text(
+        'Built account and profile management, public profiles, form validation and page protection.',
+        'Desarrollé la gestión de cuentas y perfiles, los perfiles públicos, la validación de formularios y la protección de páginas.',
+      ),
+      text(
+        'Built the dashboard for viewing the signed-in user’s published skills and verified it with different accounts.',
+        'Desarrollé el panel que muestra las habilidades del usuario autenticado y lo verifiqué con distintas cuentas.',
+      ),
+      text(
+        'Performed functional checks on authentication, profiles and the dashboard, and updated the final technical documentation.',
+        'Realicé pruebas funcionales de autenticación, perfiles y dashboard, y actualicé la documentación técnica final.',
+      ),
+    ],
+    features: [
+      text(
+        'Authentication — Register, sign in and sign out with ASP.NET Core Identity.',
+        'Autenticación. Registro, inicio y cierre de sesión con ASP.NET Core Identity.',
+      ),
+      text(
+        'Profile management — Edit account information and view public profiles.',
+        'Perfiles. Edición de la cuenta y consulta de perfiles públicos.',
+      ),
+      text(
+        'Skill CRUD — Create, view, edit and delete skill listings.',
+        'CRUD de habilidades. Creación, consulta, edición y eliminación de publicaciones.',
+      ),
+      text(
+        'Discovery — Search by text, filter by category and sort results.',
+        'Búsqueda. Consulta por texto, filtros por categoría y ordenación de resultados.',
+      ),
+      text(
+        'Personalized dashboard — View published skills associated with the signed-in user.',
+        'Panel personalizado. Consulta de las habilidades publicadas por el usuario autenticado.',
+      ),
+      text(
+        'Learning requests — Send requests and accept or reject incoming requests.',
+        'Solicitudes de aprendizaje. Envío de solicitudes y aceptación o rechazo de las recibidas.',
+      ),
+      text(
+        'Ownership-based authorization — Restrict changes to the user who owns the corresponding record.',
+        'Autorización por propiedad. Los cambios se restringen al usuario propietario del registro correspondiente.',
+      ),
+    ],
+    cardTechnologies: ['C#', '.NET 10', 'Blazor', 'Entity Framework Core', 'PostgreSQL'],
+    technologies: [
+      'C#',
+      '.NET 10',
+      'Blazor Web App',
+      'ASP.NET Core Identity',
+      'Razor Components',
+      'Entity Framework Core',
+      'PostgreSQL',
+      'Supabase',
+      'Npgsql',
+      'Bootstrap',
+      'Git & GitHub',
+      'Jira',
+    ],
+    highlightedTechnologies: ['C#', '.NET 10', 'Blazor Web App'],
+    coverImage: { ...skillShareScreenshots[0], fit: 'contain' },
+    screenshots: skillShareScreenshots,
+    galleryNote: text(
+      'The original screenshots show test accounts, skill listings and learning requests used during the course.',
+      'Las capturas originales muestran cuentas, publicaciones y solicitudes de prueba utilizadas durante el curso.',
+    ),
+    architectureFlow: true,
+    architectureTitle: text('System Architecture', 'Arquitectura del sistema'),
+    architecture: [
+      stage(
+        text('Blazor Web App', 'Blazor Web App'),
+        text(
+          'Razor Components and Bootstrap. Interactive Server handles interactive UI events on the server.',
+          'Razor Components y Bootstrap. Interactive Server procesa los eventos de la interfaz en el servidor.',
+        ),
+      ),
+      stage(
+        text('Identity and application services', 'Identity y servicios de aplicación'),
+        text(
+          'ASP.NET Core Identity manages accounts. SkillService and LearningRequestService handle application operations.',
+          'ASP.NET Core Identity gestiona las cuentas. SkillService y LearningRequestService gestionan las operaciones de la aplicación.',
+        ),
+      ),
+      stage(
+        text('Entity Framework Core', 'Entity Framework Core'),
+        text(
+          'ApplicationDbContext uses Npgsql. Services create a context per operation through IDbContextFactory.',
+          'ApplicationDbContext usa Npgsql. Los servicios crean un contexto por operación mediante IDbContextFactory.',
+        ),
+      ),
+      stage(
+        text('PostgreSQL · Supabase', 'PostgreSQL · Supabase'),
+        text(
+          'Shared database for accounts, profiles, skills, categories and learning requests.',
+          'Base de datos compartida para cuentas, perfiles, habilidades, categorías y solicitudes de aprendizaje.',
+        ),
+      ),
+    ],
+    decisions: [
+      text(
+        'Use ASP.NET Core Identity for authentication and account management.',
+        'Utilizar ASP.NET Core Identity para la autenticación y gestión de cuentas.',
+      ),
+      text(
+        'Extend ApplicationUser with full name and biography.',
+        'Extender ApplicationUser con nombre completo y biografía.',
+      ),
+      text(
+        'Use Supabase PostgreSQL as the team’s shared development database.',
+        'Utilizar PostgreSQL en Supabase como base de datos compartida por el equipo.',
+      ),
+      text(
+        'Manage persistence and schema changes with Entity Framework Core and migrations.',
+        'Gestionar la persistencia y los cambios de esquema con Entity Framework Core y migraciones.',
+      ),
+      text(
+        'Separate skill and learning request logic into application services.',
+        'Separar la lógica de habilidades y solicitudes de aprendizaje en servicios de aplicación.',
+      ),
+      text(
+        'Check the authenticated user and record ownership before allowing changes.',
+        'Comprobar la identidad y la propiedad de los registros antes de permitir cambios.',
+      ),
+      text(
+        'Create database contexts per operation through IDbContextFactory.',
+        'Crear contextos por operación mediante IDbContextFactory.',
+      ),
+    ],
+    qualityCards: [
+      {
+        icon: 'code',
+        title: text('Implemented controls', 'Controles implementados'),
+        detail: text(
+          'Form validation, protected pages and ownership checks are implemented. IdentityNoOpEmailSender does not send account confirmation or recovery email, and account confirmation is not required.',
+          'La aplicación valida formularios, protege páginas y comprueba la propiedad de los registros. IdentityNoOpEmailSender no envía correos de confirmación ni recuperación, y la confirmación de cuenta no es obligatoria.',
+        ),
+      },
+      {
+        icon: 'check',
+        manual: true,
+        title: text('Team functional testing', 'Pruebas funcionales del equipo'),
+        detail: text(
+          'The team documented checks for registration and sign-in, profile management, protected pages, skill CRUD, search and filters, the personalized dashboard, learning requests and ownership restrictions.',
+          'El equipo documentó comprobaciones de registro e inicio de sesión, gestión de perfiles, páginas protegidas, CRUD de habilidades, búsqueda y filtros, panel personalizado, solicitudes de aprendizaje y restricciones de propiedad.',
+        ),
+      },
+    ],
+    team: {
+      name: 'The_Debuggers',
+      members: ['Ariel Rojas', 'Yujin Lim', 'Jean Y. Konan'],
+      institution: 'Brigham Young University–Idaho',
+      course: 'CSE 325 – .NET Software Development',
+      period: text('Fall 2026', 'Otoño de 2026'),
+      workflow: text(
+        'The team organized work in Jira, developed on individual Git branches, reviewed and integrated changes through Pull Requests, and performed functional tests.',
+        'El equipo organizó las tareas en Jira, desarrolló en ramas individuales de Git, revisó e integró cambios mediante Pull Requests y realizó pruebas funcionales.',
+      ),
+    },
+    githubUrl: skillShareSource + '/tree/main/SkillShare',
+    links: [
+      {
+        label: text('SkillShare README', 'README de SkillShare'),
+        url: skillShareSource + '/blob/main/SkillShare/README.md',
+      },
+      {
+        label: text('Program.cs', 'Program.cs'),
+        url: skillShareSource + '/blob/main/SkillShare/Program.cs',
+      },
+      {
+        label: text('Data/ApplicationUser.cs', 'Data/ApplicationUser.cs'),
+        url: skillShareSource + '/blob/main/SkillShare/Data/ApplicationUser.cs',
+      },
+      {
+        label: text('Data/ApplicationDbContext.cs', 'Data/ApplicationDbContext.cs'),
+        url: skillShareSource + '/blob/main/SkillShare/Data/ApplicationDbContext.cs',
+      },
+      {
+        label: text(
+          'Components/Account/Pages/Register.razor',
+          'Components/Account/Pages/Register.razor',
+        ),
+        url: skillShareSource + '/blob/main/SkillShare/Components/Account/Pages/Register.razor',
+      },
+      {
+        label: text(
+          'Components/Account/Pages/Manage/Index.razor',
+          'Components/Account/Pages/Manage/Index.razor',
+        ),
+        url: skillShareSource + '/blob/main/SkillShare/Components/Account/Pages/Manage/Index.razor',
+      },
+      {
+        label: text('Components/Pages/Home.razor', 'Components/Pages/Home.razor'),
+        url: skillShareSource + '/blob/main/SkillShare/Components/Pages/Home.razor',
+      },
+      {
+        label: text(
+          'PR #1 · Authentication and Profile Management',
+          'PR #1 · Autenticación y gestión de perfiles',
+        ),
+        url: skillShareSource + '/pull/1',
+      },
+      {
+        label: text(
+          'PR #4 · Home Dashboard and User Skills Management',
+          'PR #4 · Panel de inicio y habilidades del usuario',
+        ),
+        url: skillShareSource + '/pull/4',
+      },
+      {
+        label: text(
+          'PR #7 · Final Project Documentation',
+          'PR #7 · Documentación final del proyecto',
+        ),
+        url: skillShareSource + '/pull/7',
+      },
+    ],
+  },
   {
     id: 'cashboard-family',
     slug: 'cashboard-family',
     cardTechnologies: ['C#', 'ASP.NET Core', 'Angular', 'Entity Framework Core', 'PostgreSQL'],
-    order: 1,
+    order: 3,
     visible: true,
     title: 'CashBoard Family',
     category: text('Full Stack Development', 'Desarrollo full stack'),
@@ -320,7 +626,7 @@ export const projects: Project[] = [
       fit: 'contain',
     },
     cardTechnologies: ['C#', 'Unity 6'],
-    order: 3,
+    order: 4,
     visible: true,
     title: 'Ashveil Relics',
     category: text('Game Development', 'Desarrollo de videojuegos'),
@@ -534,7 +840,7 @@ export const projects: Project[] = [
     id: 'developer-portfolio',
     slug: 'developer-portfolio',
     cardTechnologies: ['Angular', 'TypeScript', 'SCSS', 'GitHub Actions'],
-    order: 4,
+    order: 5,
     visible: true,
     title: 'Developer Portfolio',
     category: text('Frontend Development', 'Desarrollo frontend'),

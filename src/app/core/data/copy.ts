@@ -138,6 +138,7 @@ export const copy = {
     en: 'Architecture',
     es: 'Arquitectura',
   },
+  teamWorkflow: { en: 'Team & Development Workflow', es: 'Equipo y flujo de desarrollo' },
   gallery: {
     en: 'Screenshots',
     es: 'Capturas',

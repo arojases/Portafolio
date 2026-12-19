@@ -84,6 +84,12 @@ h2 {
   gap: 0.65rem 1.25rem;
   flex-wrap: wrap;
 }
+.references li {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
 dl {
   margin: 0;
 }
@@ -196,4 +202,15 @@ dd {
   border-radius: 0.35rem;
   background: var(--surface);
   color: var(--text);
+}
+
+.contribution-list,
+.project-team .tags {
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 691px) {
+  .case-grid-contributions {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
 }

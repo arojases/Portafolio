@@ -1,5 +1,7 @@
 # Developer Portfolio
 
+Version 1.1 features five project case studies.
+
 Personal software development portfolio built with Angular 21 and TypeScript, showcasing my professional background, technical skills, and selected software projects.
 
 My primary focus is Full Stack Development with C#, .NET, and ASP.NET Core.
@@ -26,8 +28,9 @@ My primary focus is Full Stack Development with C#, .NET, and ASP.NET Core.
 
 | Project | Technologies | Repository |
 | --- | --- | --- |
-| CashBoard Family | C#, ASP.NET Core, Angular, PostgreSQL | [Repository](https://github.com/arojases/CashBoard-Family) |
+| SkillShare | C#, .NET 10, Blazor, Entity Framework Core, PostgreSQL | [Repository](https://github.com/arojases/The_Debuggers/tree/main/SkillShare) |
 | IT Incident Manager | Python, Flask, SQLite | [Repository](https://github.com/arojases/Gestion-de-Incidentes) |
+| CashBoard Family | C#, ASP.NET Core, Angular, PostgreSQL | [Repository](https://github.com/arojases/CashBoard-Family) |
 | Ashveil Relics | C#, Unity 6 | [Technical Showcase](https://github.com/arojases/AshveilRelics-Showcase) |
 | Developer Portfolio | Angular 21, TypeScript, SCSS | [Repository](https://github.com/arojases/Portafolio) |
 
@@ -99,7 +102,7 @@ The latest Pages validation passed **9 automated tests** covering the project ca
 
 ### Lighthouse Results
 
-Lighthouse 13.6.0 audited the production home page served locally with its mobile preset.
+In version 1.0, Lighthouse 13.6.0 audited the production home page served locally with its mobile preset.
 
 | Category | Score |
 | --- | ---: |

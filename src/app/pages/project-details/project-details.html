@@ -18,13 +18,23 @@
       <img [src]="cover.src" [alt]="lang.text(cover.alt)" fetchpriority="high" />
     </figure>
   }
-  <div class="case-grid">
+  <div
+    class="case-grid"
+    [class.case-grid-contributions]="item.contributionItems?.length && !item.solution"
+  >
     @for (key of caseStudy; track key) {
       @let label = item.caseStudyLabels?.[key];
       @if (item[key]; as value) {
         <section class="panel">
           <h2>{{ label ? lang.text(label) : lang.t(key) }}</h2>
           <p>{{ lang.text(value) }}</p>
+          @if (key === 'contributions' && item.contributionItems; as contributions) {
+            <ul class="detail-list contribution-list">
+              @for (contribution of contributions; track contribution.en) {
+                <li>{{ lang.text(contribution) }}</li>
+              }
+            </ul>
+          }
         </section>
       }
     }
@@ -51,7 +61,12 @@
   </div>
   @if (item.architecture.length) {
     <section aria-labelledby="architecture-title">
-      <app-section-heading id="architecture-title" [title]="lang.t('architecture')" />
+      <app-section-heading
+        id="architecture-title"
+        [title]="
+          item.architectureTitle ? lang.text(item.architectureTitle) : lang.t('architecture')
+        "
+      />
       <app-architecture-diagram
         [stages]="item.architecture"
         [showFlow]="item.architectureFlow ?? false"
@@ -145,7 +160,11 @@
   }
   @if (item.screenshots?.length) {
     <section aria-labelledby="gallery-title">
-      <app-section-heading id="gallery-title" [title]="lang.t('gallery')" />
+      <app-section-heading
+        id="gallery-title"
+        [title]="lang.t('gallery')"
+        [description]="item.galleryNote ? lang.text(item.galleryNote) : undefined"
+      />
       <app-project-gallery [images]="item.screenshots ?? []" />
     </section>
   }
@@ -182,6 +201,24 @@
         </section>
       }
     </div>
+  }
+  @if (item.team; as team) {
+    <section aria-labelledby="team-title">
+      <app-section-heading id="team-title" [title]="lang.t('teamWorkflow')" />
+      <div class="panel project-team">
+        <h3>{{ team.name }}</h3>
+        <ul class="tags">
+          @for (member of team.members; track member) {
+            <li>{{ member }}</li>
+          }
+        </ul>
+        <p>
+          {{ team.institution }} · {{ team.course }} · {{ lang.text(team.period) }} ·
+          {{ lang.text(item.status) }}
+        </p>
+        <p>{{ lang.text(team.workflow) }}</p>
+      </div>
+    </section>
   }
   @if (item.links?.length) {
     <section aria-labelledby="links-title">

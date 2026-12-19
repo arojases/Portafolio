@@ -29,13 +29,16 @@ export interface Project {
   problem?: Localized;
   solution?: Localized;
   contributions?: Localized;
+  contributionItems?: Localized[];
   features: Localized[];
   technologies: string[];
   cardTechnologies?: string[];
   cardImage?: ProjectImage;
   coverImage?: ProjectImage;
   screenshots?: ProjectImage[];
+  galleryNote?: Localized;
   architecture: ArchitectureStage[];
+  architectureTitle?: Localized;
   architectureFlow?: boolean;
   architectureSystems?: boolean;
   prioritizeDetailDownload?: boolean;
@@ -65,6 +68,14 @@ export interface Project {
   controls?: { action: Localized; keys: Localized }[];
   installation?: Localized[];
   credits?: Localized;
+  team?: {
+    name: string;
+    members: string[];
+    institution: string;
+    course: string;
+    period: Localized;
+    workflow: Localized;
+  };
   visible: boolean;
   order: number;
 }
